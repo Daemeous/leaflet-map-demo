@@ -25,6 +25,7 @@ Live: **https://daemeous.github.io/leaflet-map-demo/**
 | Stockton North & West | https://daemeous.github.io/stockton-north-west/ |
 | Staffordshire Moorlands | https://daemeous.github.io/staffordshire-moorlands/ |
 | Lewes | https://daemeous.github.io/lewes/ |
+| Wyre Forest | https://daemeous.github.io/wyre-forest/ |
 
 Related project — **[Pothole Watch](https://github.com/Daemeous/stafford-potholes)**, same visual style, separate Sheet/Apps Script backend.
 
